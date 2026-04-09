@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subways of Budapest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="menu">
+        <h1>Subways of Budapest</h1>
+        <label for="playerName">Enter your name:</label>
+        <input type="text" id="playerName" placeholder="Player Name">
+        <div class="menu-buttons">
+            <button id="startButton">Start Game</button>
+            <button id="rulesButton">Game Rules</button>
+        </div>
+    </div>
+
+    <div id="gameScreen" class="hidden">
+        <div id="header">
+            <div id="playerDisplay"></div>
+            <div id="timer">Time: 0s</div>
+            <div id="currentLine">Current Line: </div>
+        </div>
+        <canvas id="board" width="600" height="600"></canvas>
+        <div id="cardDeck">
+            <h3>Current Card:</h3>
+            <div id="currentCard">-</div>
+            <button id="drawCard">Draw Next Card</button>
+        </div>
+        <div id="roundInfo">Round: 1</div>
+        <div id="scoreInfo">Score: 0</div>
+        <button id="nextRound" class="hidden">Next Round</button>
+    </div>
+
+    <div id="rulesModal" class="hidden">
+        <h2>Game Rules</h2>
+        <p>
+        Connect stations according to your card. Segments must follow grid rules (90° or 45°), cannot intersect, cannot loop, and only connect to the station on the current card. Joker can replace any station type. Build metro lines across the city to maximize points!
+        </p>
+        <button id="closeRules">Close</button>
+    </div>
+
+    <div id="gameOver" class="hidden">
+    <h2>Game Over</h2>
+    <p id="finalScoreText"></p>
+    <button id="restartBtn">Restart</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
